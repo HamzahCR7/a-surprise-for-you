@@ -23,7 +23,7 @@
   <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
   <header class="site-header" id="siteHeader">
     <a class="brand" href="#opening" aria-label="A Sky Full of Blue, home"><span class="brand-dot"></span> A SKY FULL OF BLUE</a>
-    <button class="sound-toggle" id="soundToggle" aria-label="Toggle birthday music" title="Birthday music: off"><span class="sound-icon">♪</span><span class="sound-state">Music off</span></button>
+    <button class="sound-toggle" id="soundToggle" aria-label="Play birthday music" title="Tap to start birthday music"><span class="sound-icon">♪</span><span class="sound-state">Tap for music</span></button>
   </header>
   <main>
     <section class="opening screen active" id="opening" aria-labelledby="openingName">
@@ -127,7 +127,7 @@
   </main>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button><button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button><figure><img id="lightboxImage" alt=""><figcaption id="lightboxCaption"></figcaption></figure><button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">›</button><div class="lightbox-count" id="lightboxCount"></div></div>
   <div class="burst-overlay" id="burstOverlay" aria-hidden="true"></div>
-  <audio id="backgroundMusic" src="assets/music/sub_clair-happy-birthday-592177.mp3" preload="none" loop></audio>
+  <audio id="backgroundMusic" src="assets/music/sub_clair-happy-birthday-592177.mp3" preload="auto" playsinline loop></audio>
   <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
   <script type="module" src="three-scene.js"></script>
   <script src="script.js"></script>

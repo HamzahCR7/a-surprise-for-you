@@ -103,6 +103,13 @@ main>section{height:100svh;height:100dvh;padding:calc(58px + env(safe-area-inset
   .wish-inside b{font-size:11px!important}
   .wish-inside small{font-size:12px!important;line-height:1.4}
 }
+/* Mobile browsers need a clear, user initiated tap before they allow music. */
+@media(max-width:700px){
+  .pre-birthday .site-header{opacity:1!important;pointer-events:none!important;background:transparent!important;border:0!important}
+  .pre-birthday .site-header .brand{visibility:hidden}
+  .pre-birthday .site-header .sound-toggle{visibility:visible;pointer-events:auto;margin-left:auto;background:rgba(6,20,46,.72);backdrop-filter:blur(10px)}
+  .pre-birthday .site-header .sound-state{display:inline}
+}
 @media(prefers-reduced-motion:reduce){.blue-charm{animation:none!important;opacity:.55}}
 .birthday-cake{appearance:none;-webkit-appearance:none;border:0;padding:0;background:transparent;color:inherit;cursor:pointer;touch-action:manipulation}
 /* The opening birthday ritual: three distinct taps, a cake cut, then a one-time reveal. */

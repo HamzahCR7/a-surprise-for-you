@@ -148,6 +148,7 @@ function reflectMusicState(enabled, label = enabled ? 'Music on' : 'Music off') 
   soundEnabled = enabled;
   const button = $('#soundToggle');
   button.querySelector('.sound-state').textContent = label;
+  button.setAttribute('aria-label', enabled ? 'Turn birthday music off' : 'Play birthday music');
   button.title = enabled ? 'Birthday music: on' : 'Birthday music: off';
 }
 async function startMusicFromLanding(fromGesture = false) {
@@ -169,11 +170,11 @@ async function startMusicFromLanding(fromGesture = false) {
 // Try sound on arrival; if autoplay is blocked, begin at the first user gesture.
 startMusicFromLanding();
 document.addEventListener('pointerdown', (event) => {
-  if (event.target.closest('#soundToggle')) return;
+  if (event.target instanceof Element && event.target.closest('#soundToggle')) return;
   startMusicFromLanding(true);
 }, { once: true, capture: true });
 document.addEventListener('keydown', (event) => {
-  if (event.target.closest('#soundToggle')) return;
+  if (event.target instanceof Element && event.target.closest('#soundToggle')) return;
   startMusicFromLanding(true);
 }, { once: true, capture: true });
 backgroundMusic.addEventListener('error', () => {
