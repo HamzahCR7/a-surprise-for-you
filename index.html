@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06142e">
+  <meta name="description" content="A birthday celebration made with love for Harini.">
+  <title>Happy Birthday Harini</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="pre-birthday">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <canvas id="threeScene" aria-hidden="true"></canvas>
+  <div class="party-backdrop" aria-hidden="true"><i class="party-balloon balloon-left"></i><i class="party-balloon balloon-right"></i><i class="party-balloon balloon-small"></i><span class="party-confetti"></span><span class="party-glow"></span>
+    <span class="blue-charm charm-bow"><svg viewBox="0 0 100 100"><path d="M47 48C27 28 10 25 9 42c-1 13 15 20 35 15L20 76c-9 7-4 17 7 13l23-27"/><path d="M53 48c20-20 37-23 38-6 1 13-15 20-35 15l24 19c9 7 4 17-7 13L50 62"/><circle cx="50" cy="53" r="9"/></svg></span>
+    <span class="blue-charm charm-flower"><svg viewBox="0 0 100 100"><path d="M50 42C39 24 47 10 55 18c6 6 5 17 2 25 16-15 31-10 25-1-4 7-15 9-24 10 21 5 23 20 12 21-8 1-16-7-20-15 2 21-12 27-17 17-4-7 0-18 7-25-19 10-31 1-22-7 6-5 18-4 26-1-15-14-8-29 1-22 6 4 8 15 7 24z"/><circle cx="51" cy="51" r="7"/><path d="M51 59c1 18-8 28-18 32" fill="none" stroke="currentColor" stroke-width="4"/></svg></span>
+    <span class="blue-charm charm-butterfly"><svg viewBox="0 0 100 100"><path d="M48 48C34 18 9 20 15 43c3 11 19 15 32 12C20 56 14 78 28 82c10 3 19-8 22-20 3 12 12 23 22 20 14-4 8-26-19-27 13 3 29-1 32-12 6-23-19-25-33 5l-2 11z"/><path d="M49 44c-5-8-10-11-13-12m15 12c5-8 10-11 13-12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+    <span class="blue-charm charm-crystal">✧</span>
+  </div>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#opening" aria-label="A Sky Full of Blue, home"><span class="brand-dot"></span> A SKY FULL OF BLUE</a>
+    <button class="sound-toggle" id="soundToggle" aria-label="Toggle birthday music" title="Birthday music: off"><span class="sound-icon">♪</span><span class="sound-state">Music off</span></button>
+  </header>
+  <main>
+    <section class="opening screen active" id="opening" aria-labelledby="openingName">
+      <div class="opening-sky" aria-hidden="true"><div class="moon-orb"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div></div>
+      <div class="darkroom" id="darkroom">
+        <div class="darkroom-stars" aria-hidden="true"></div>
+        <div class="wish-countdown" id="wishCountdown" aria-live="polite"><p class="countdown-title">Make a wish</p><span class="countdown-number" id="countdownNumber">5</span><p class="countdown-caption">Your little moment begins in...</p></div>
+        <p class="darkroom-note">A little wish, before the magic...</p>
+        <button class="birthday-cake" id="birthdayCake" type="button" aria-label="Tap each of the three candles">
+          <div class="cake-candles"><span class="candle candle-a"><i class="flame"></i></span><span class="candle candle-b"><i class="flame"></i></span><span class="candle candle-c"><i class="flame"></i></span></div>
+          <div class="cake-top"></div>
+          <div class="cake-layer cake-layer-top"><span class="cake-icing"></span><span class="cake-rosettes"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="cake-berry berry-one"></span><span class="cake-berry berry-two"></span><span class="cake-berry berry-three"></span><span class="cake-gold-star star-one">✦</span><span class="cake-gold-star star-two">✦</span></div>
+          <div class="cake-layer cake-layer-bottom"><span class="cake-icing"></span><svg class="cake-garland" viewBox="0 0 440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M-12 5 C35 5 31 76 86 76 S138 5 184 5 S235 76 290 76 S340 5 386 5 S430 76 458 76"/><path class="garland-gold" d="M-12 13 C35 13 35 83 86 83 S138 13 184 13 S235 83 290 83 S340 13 386 13 S430 83 458 83"/></svg><span class="cake-side-berry side-berry-one"></span><span class="cake-side-berry side-berry-two"></span><span class="cake-side-berry side-berry-three"></span></div>
+          <span class="cake-cut-line" aria-hidden="true"></span><span class="cake-wedge-gap" aria-hidden="true"></span><span class="cake-slice" aria-hidden="true"><i></i><i></i><i></i></span><div class="cake-plate"></div>
+          <span class="cake-spark spark-a">✦</span><span class="cake-spark spark-b">✧</span>
+        </button>
+        <h1 class="blow-prompt">Make a wish.<br><em>Tap each candle.</em></h1>
+        <p class="blow-hint" id="blowHint" aria-live="polite">Tap all three candle flames, one at a time.</p>
+        <button class="cake-knife" id="cakeKnife" type="button" aria-label="Cut the cake with the knife" hidden><span class="knife-blade"></span><span class="knife-bolster"></span><span class="knife-handle"><i></i><i></i><i></i></span><span class="knife-glint">✦</span></button>
+        <div class="curtain-scene" id="curtainScene" hidden>
+          <p class="curtain-instruction" id="curtainInstruction">A little surprise is waiting behind the curtain.</p>
+          <div class="curtain-wishes" id="curtainWishes" hidden>
+            <p class="eyebrow">THREE LITTLE WISHES</p>
+            <p class="balloon-instruction" id="balloonInstruction">Pop each balloon to find a little wish.</p>
+            <div class="curtain-wish-row">
+              <button class="wish-balloon balloon-wish-blue" type="button" data-wish="0" aria-label="Pop the blue balloon to reveal a wish"><span class="balloon-name">JOY</span><span class="balloon-shape"><i></i></span><span class="balloon-knot"></span><span class="balloon-string"></span><span class="wish-inside" hidden><b>MORE SMILES</b><small>Happiness in the smallest moments.</small></span></button>
+              <button class="wish-balloon balloon-wish-cyan" type="button" data-wish="1" aria-label="Pop the cyan balloon to reveal a wish"><span class="balloon-name">ADVENTURE</span><span class="balloon-shape"><i></i></span><span class="balloon-knot"></span><span class="balloon-string"></span><span class="wish-inside" hidden><b>MORE ADVENTURES</b><small>Experiences worth remembering.</small></span></button>
+              <button class="wish-balloon balloon-wish-lilac" type="button" data-wish="2" aria-label="Pop the lilac balloon to reveal a wish"><span class="balloon-name">DREAMS</span><span class="balloon-shape"><i></i></span><span class="balloon-knot"></span><span class="balloon-string"></span><span class="wish-inside" hidden><b>MORE DREAMS</b><small>Keep growing and reaching for them.</small></span></button>
+            </div>
+            <button class="button button-primary" id="curtainContinue" hidden>Step into your birthday <span>→</span></button>
+          </div>
+          <button class="curtain" id="curtainButton" aria-label="Open the curtain"><span class="curtain-rod"></span><span class="curtain-drape curtain-left"></span><span class="curtain-drape curtain-right"></span><span class="curtain-tap-hint">TAP TO OPEN THE CURTAIN <i>✦</i></span></button>
+        </div>
+      </div>
+      <div class="opening-content">
+        <p class="opening-phrase phrase-one">Some days are special...</p>
+        <p class="opening-phrase phrase-two">And some people make them<br>even more special.</p>
+        <div class="name-lockup"><h1 id="openingName" aria-label="Harini"><span class="name-letter" style="--letter:0">H</span><span class="name-letter" style="--letter:1">A</span><span class="name-letter" style="--letter:2">R</span><span class="name-letter" style="--letter:3">I</span><span class="name-letter" style="--letter:4">N</span><span class="name-letter" style="--letter:5">I</span></h1><p class="date-line">09 <span>·</span> DECEMBER <span>·</span> 2026</p></div>
+      <button class="button button-primary enter-button" id="enterExperience">There's something for you <span aria-hidden="true">→</span></button>
+      </div>
+    </section>
+
+    <section class="birthday-reveal section-wrap" id="birthday" aria-labelledby="birthdayTitle">
+      <div class="reveal-star" aria-hidden="true">✦</div>
+      <p class="eyebrow" data-reveal>9 DECEMBER 2026</p>
+      <h2 id="birthdayTitle" data-reveal>HAPPY<br><em>BIRTHDAY</em><br><span>HARINI!</span></h2>
+      <p class="spotlight" data-reveal>Today, the spotlight belongs to you.</p>
+      <p class="section-intro" data-reveal>Here's a little something to make your special day even more special.</p>
+      <button class="journey-next" data-next="wishes">See your wishes <span>↓</span></button>
+      <div class="birthday-glow" aria-hidden="true"></div>
+    </section>
+
+    <section class="wish-section section-wrap" id="wishes" aria-labelledby="wishTitle">
+      <div class="wish-card glass-card" data-reveal>
+        <span class="card-spark" aria-hidden="true">✧</span>
+        <p class="eyebrow">FROM THE HEART</p>
+        <h2 id="wishTitle">A little wish<br><em>for you...</em></h2>
+        <div class="wish-copy"><p>They say a thing of beauty is a joy forever. I guess I found some of my most joyous moments in a beauty who's reading this. ❤️</p><p>I imagine a world where you always find peace, calmness, happiness and fulfilment. I want you to fly higher in the sky, with the wings of your dreams, and reach every destination your heart wishes for.</p><p>And whenever you feel low, dull or lost, I hope you know that you'll always find me standing beside you, cheering for you and wishing the best for you.</p><p class="wish-signoff"><strong>Happy Birthday, my Sunshine! ☀️</strong></p><p class="wish-signoff">The world is yours. Go make it beautiful! ❤️</p></div>
+      </div>
+      <button class="journey-next" data-next="threeWishes">A few more wishes <span>↓</span></button>
+    </section>
+
+    <section class="three-wishes section-wrap" id="three-wishes" aria-labelledby="threeTitle">
+      <div class="section-heading" data-reveal><p class="eyebrow">THREE LITTLE WISHES</p><h2 id="threeTitle">A few things the<br><em>world owes you.</em></h2></div>
+      <div class="wish-grid">
+        <article class="mini-wish tilt-card" tabindex="0" data-reveal><span class="wish-number">01</span><span class="wish-symbol">☼</span><h3>MORE SMILES</h3><p>May you always find happiness in the smallest moments.</p><span class="wish-rule"></span></article>
+        <article class="mini-wish tilt-card" tabindex="0" data-reveal><span class="wish-number">02</span><span class="wish-symbol">✧</span><h3>MORE ADVENTURES</h3><p>May life surprise you with experiences worth remembering.</p><span class="wish-rule"></span></article>
+        <article class="mini-wish tilt-card" tabindex="0" data-reveal><span class="wish-number">03</span><span class="wish-symbol">☾</span><h3>MORE DREAMS</h3><p>May you keep growing, learning and achieving everything you work towards.</p><span class="wish-rule"></span></article>
+      </div>
+      <button class="journey-next" data-next="gallery">Open your album <span>↓</span></button>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery" aria-labelledby="galleryTitle">
+      <div class="gallery-heading" data-reveal><div><p class="eyebrow">A PERSONAL ALBUM</p><h2 id="galleryTitle">A Few Frames,<br><em>A Thousand Smiles</em></h2></div><p>Some moments are worth<br>keeping a little closer.</p></div>
+      <div class="gallery-grid" id="galleryGrid" aria-label="Photo gallery"></div>
+      <p class="gallery-footnote" id="galleryNote">Your favorite memories will live here. Add photos to <code>assets/images/</code> to fill this little album.</p>
+      <button class="journey-next" data-next="surprise">Continue the celebration <span>↓</span></button>
+    </section>
+
+
+    <section class="surprise-section section-wrap" id="surprise" aria-labelledby="surpriseTitle">
+      <div class="surprise-heading" data-reveal><p class="eyebrow">SOMETHING TO OPEN</p><h2 id="surpriseTitle">One Little Surprise<br><em>Remains...</em></h2><p>Go on — this one's for you.</p></div>
+      <button class="gift-button" id="giftButton" aria-label="Open the birthday gift">
+        <span class="gift-sparkles" aria-hidden="true">✦　 ·　 ✧　 ·　✦</span><span class="gift-box"><span class="gift-lid"><i></i></span><span class="gift-body"><i></i></span><span class="gift-bow"></span></span><span class="gift-shadow"></span>
+      </button>
+      <div class="gift-message" id="giftMessage" aria-live="polite" hidden><p class="eyebrow">A LITTLE REMINDER</p><p>You deserve happiness, kindness, peace and all the beautiful things life has to offer.</p><p>I hope this year gives you countless reasons to smile.</p><p class="gift-signoff">Have the loveliest birthday, Harini! <span>💙</span></p></div>
+      <p class="gift-prompt" id="giftPrompt">Tap the gift to unwrap your surprise</p>
+      <button class="journey-next" data-next="finale">See your grand finale <span>↓</span></button>
+    </section>
+
+    <section class="finale screen" id="finale" aria-labelledby="finaleTitle">
+      <canvas id="fireworks" aria-hidden="true"></canvas><div class="finale-halo" aria-hidden="true"></div>
+      <div class="finale-content"><p class="eyebrow" data-reveal>AND BEFORE THE NIGHT IS OVER...</p><p class="finale-line" data-reveal>May this year be your<br>most beautiful chapter yet.</p><h2 data-reveal>Keep smiling.<br>Keep shining.<br>Keep being <em>YOU.</em></h2><p class="finale-birthday" id="finaleTitle" data-reveal>HAPPY BIRTHDAY,<br><span>HARINI <b>💙</b></span></p><button class="button button-quiet" id="continueClosing">One last thing <span>↓</span></button></div>
+      <button class="journey-next finale-next" id="finaleNext">A last little note <span>↓</span></button>
+    </section>
+
+    <section class="creator-section screen" id="creator" aria-labelledby="creatorTitle">
+      <div class="creator-content"><p class="eyebrow" data-reveal>THE LAST LITTLE NOTE</p><p class="creator-preface" data-reveal>One last thing...</p><p class="creator-message" data-reveal>Only thing that matters is your smile and happiness,<br>and this was made just for you.</p><h2 id="creatorTitle" class="creator-signature" data-reveal>Made by <span>Hamzah.</span></h2><p class="creator-sub" data-reveal>With a little creativity, a little effort,<br>and lots of good wishes. <b>💙</b></p><button class="button button-primary replay-button" id="replayButton">Relive the magic <span>↗</span></button></div>
+      <div class="creator-orb" aria-hidden="true"></div><footer>MADE WITH CARE · DECEMBER 2026</footer>
+    </section>
+  </main>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden><button class="lightbox-close" id="lightboxClose" aria-label="Close photo viewer">×</button><button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button><figure><img id="lightboxImage" alt=""><figcaption id="lightboxCaption"></figcaption></figure><button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">›</button><div class="lightbox-count" id="lightboxCount"></div></div>
+  <div class="burst-overlay" id="burstOverlay" aria-hidden="true"></div>
+  <audio id="backgroundMusic" src="assets/music/sub_clair-happy-birthday-592177.mp3" preload="none" loop></audio>
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js"}}</script>
+  <script type="module" src="three-scene.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
